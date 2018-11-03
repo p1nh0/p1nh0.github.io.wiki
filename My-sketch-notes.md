@@ -1,5 +1,8 @@
 # Tools
 [Bootstrap framework](https://getbootstrap.com)
+
+[Bootstrap icons](https://getbootstrap.com/docs/3.3/components/)
+
 [p5.js](https://p5js.org)
 
 
